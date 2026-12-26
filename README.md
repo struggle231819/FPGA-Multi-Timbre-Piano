@@ -7,12 +7,12 @@
 [![Board](https://img.shields.io/badge/Board-Sipeed%20Tang%20Primer%2025K%20%2B%20Dock-ff6600)](https://wiki.sipeed.com/hardware/zh/tang/tang-primer-25k/primer-25k.html)
 [![Toolchain](https://img.shields.io/badge/EDA-Gowin%20V1.9.12.04-2ea44f)](https://www.gowinsemi.com.cn/)
 ![Audio](https://img.shields.io/badge/Audio-48.828kHz%2024--bit%20True%20Stereo%20I2S-blueviolet)
-![Author](https://img.shields.io/badge/Author-ges280388--hub-informational)
+![Team](https://img.shields.io/badge/Team-struggle231819%20%26%20ges280388--hub-informational)
 ![License](https://img.shields.io/badge/License-MIT-brightgreen)
 
 ## 项目简介 (Overview)
 
-**FPGA-Multi-Timbre-Piano（FPGA 多音色智能电子琴）** 是由 **ges280388-hub** 基于 **Sipeed Tang Primer 25K (`GW5A-LV25MG121NC1/I0`) + 25K Dock 底板** 纯 Verilog HDL 全硬件设计与实现的数字音乐合成工作站。
+**FPGA-Multi-Timbre-Piano（FPGA 多音色智能电子琴）** 是由团队队长 **struggle231819** 与团队成员 **ges280388-hub** 协作，基于 **Sipeed Tang Primer 25K (`GW5A-LV25MG121NC1/I0`) + 25K Dock 底板** 纯 Verilog HDL 全硬件设计与实现的数字音乐合成工作站。
 
 与传统依赖软核 MCU 或单音方波分频的简易 FPGA 电子琴不同，本项目采用 **6 级深度时分复用流水线 (6-Stage TDM Pipeline)**，在单颗高云 25K FPGA 上实现了 **64 复音齐鸣 (64-Voice Polyphony)**、**15-bit 线性插值高精度正弦合成 (SFDR > 92 dB)**、**12 种商业级乐器声学建模音色**、**11 白键铜箔电容隔空触键测速**、**实时多维和弦识别与自动伴奏引擎**、**24-bit 零底噪真立体声 DSP 空间效果器**、**2.4 寸彩屏实时频谱/李萨如示波器与触控 UI**，以及 **JDY-23 蓝牙盲插自适应串口编曲录音系统**。
 
@@ -254,5 +254,5 @@ FPGA-Multi-Timbre-Piano/
 
 ## 开源协议与作者 (Author & License)
 
-* **作者 (Author)**：[ges280388-hub](https://github.com/ges280388-hub)
+* **维护与团队成员 (Maintainers)**：[struggle231819](https://github.com/struggle231819)（Team Lead） & [ges280388-hub](https://github.com/ges280388-hub)（Team Member）
 * **开源协议 (License)**：本项目基于 MIT License 开源，版权所有 `Copyright (c) 2026 ges280388-hub`，欢迎 Star、Fork 与二次开发交流。
